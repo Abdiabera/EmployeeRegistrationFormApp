@@ -5,8 +5,6 @@ from kivy.uix.label import Label
 from kivy.uix.textinput import TextInput
 from kivy.uix.button import Button
 from kivy.uix.boxlayout import BoxLayout
-
-
 class miniApp(GridLayout):
     def __init__(self, **kwargs):
         super(miniApp, self).__init__()
